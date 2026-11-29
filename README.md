@@ -87,8 +87,6 @@ g++ -std=c++17 -O2 main.cpp -o main
 .\main
 ```
 
-On Linux or Mac, use `./main` to run.
-
 Notes:
 
 - `main.cpp` already includes the other `.cpp` files, so compile only `main.cpp`. Do not use `g++ *.cpp`.
