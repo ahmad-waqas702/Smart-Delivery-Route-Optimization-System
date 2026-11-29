@@ -100,23 +100,23 @@ Notes:
 
 ```
 L|Warehouse
-L|City Center
-L|University
-L|Hospital
+L|Multan
+L|Lahore
+L|Faisalabad
 L|Airport
 L|Railway Station
-L|Industrial Area
-L|Residential Area
-R|Warehouse|City Center|5
-R|Warehouse|Industrial Area|8
-R|City Center|University|3
-R|City Center|Hospital|4
-R|University|Airport|7
-R|Hospital|Railway Station|6
+L|University Hostel
+L|Chiniot 
+R|Warehouse|Multan|5
+R|Warehouse|University Hostel|8
+R|Multan||3
+R|Multan|Faisalabad|4
+R||Airport|7
+R|Faisalabad|Railway Station|6
 R|Railway Station|Airport|5
-R|Industrial Area|Residential Area|4
-R|Residential Area|Hospital|9
-R|City Center|Railway Station|10
+R|University Hostel|Chiniot |4
+R|Chiniot|Faisalabad|9
+R|Multan|Railway Station|10
 ```
 
 ## Sample Run
@@ -128,23 +128,9 @@ R|City Center|Railway Station|10
 5. Option 14 from `Warehouse` to `Airport` gives:
 
 ```
-Route: Warehouse -> City Center -> University -> Airport
+Route: Warehouse -> Chiniot -> University -> Airport
 Total distance: 15 km
 ```
-
-## Screenshots
-
-| Feature | Screenshot |
-|---|---|
-| Main menu | ![Main menu](screenshots/menu.png) |
-| Register customer and parcel | ![Register](screenshots/register.png) |
-| Urgent and normal processing | ![Dispatch](screenshots/dispatch.png) |
-| History and undo | ![History and undo](screenshots/history_undo.png) |
-| City network | ![City network](screenshots/city_network.png) |
-| BFS and DFS | ![BFS and DFS](screenshots/bfs_dfs.png) |
-| Shortest route | ![Shortest route](screenshots/shortest_route.png) |
-| Minimum network (Prim) | ![Prim](screenshots/prim.png) |
-| BST and AVL comparison | ![BST and AVL](screenshots/bst_avl.png) |
 
 ## Time Complexity
 
