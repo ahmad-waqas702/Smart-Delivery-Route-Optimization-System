@@ -1,0 +1,18 @@
+L|Warehouse
+L|Multan
+L|Lahore
+L|Faisalabad
+L|Airport
+L|Railway Station
+L|University Hostel
+L|Chiniot 
+R|Warehouse|Multan|5
+R|Warehouse|University Hostel|8
+R|Multan||3
+R|Multan|Faisalabad|4
+R||Airport|7
+R|Faisalabad|Railway Station|6
+R|Railway Station|Airport|5
+R|University Hostel|Chiniot |4
+R|Chiniot|Faisalabad|9
+R|Multan|Railway Station|10
